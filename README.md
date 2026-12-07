@@ -302,6 +302,8 @@ This project is dual licensed.
 - **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 <!-- tbj:license:end -->
 
+Additional terms: see [`NOTICE`](NOTICE) for third-party notices and the [`TRADEMARKS.md`](TRADEMARKS.md) policy for use of the project name and branding.
+
 ---
 
 <div align="center">
