@@ -78,6 +78,12 @@ in `main.py` behind the requesting user's plan instead of a single global key.
 
 ## Screenshots
 
+The report is the cached sample for thebooleanjulian.dev.
+
+![Start page with the address field and sample reports](docs/screenshots/home.png)
+
+![Sample report with the overall grade, category scores and technical checks](docs/screenshots/sample-report.png)
+
 ![Probe — SEO Analyzer](assets/hero.png)
 
 ## Tech Stack
