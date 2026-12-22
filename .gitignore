@@ -7,3 +7,5 @@ venv/
 *.log
 .zeabur/
 .wrangler/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini

@@ -78,6 +78,12 @@ in `main.py` behind the requesting user's plan instead of a single global key.
 
 ## Screenshots
 
+The report is the cached sample for thebooleanjulian.dev.
+
+![Start page with the address field and sample reports](docs/screenshots/home.png)
+
+![Sample report with the overall grade, category scores and technical checks](docs/screenshots/sample-report.png)
+
 ![Probe — SEO Analyzer](assets/hero.png)
 
 ## Tech Stack
@@ -293,12 +299,14 @@ breaking/legal changes, minor for new features, patch for fixes. Matches the
   export via print stylesheet, optional Ahrefs Domain Rating verification
   hook, MIT license.
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 Additional terms: see [`NOTICE`](NOTICE) for third-party notices and the [`TRADEMARKS.md`](TRADEMARKS.md) policy for use of the project name and branding.
 
