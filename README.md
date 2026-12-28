@@ -10,7 +10,11 @@
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Claude API](https://img.shields.io/badge/-Claude%20API-D4A017)
-![License](https://img.shields.io/badge/license-AGPLv3%20%2F%20Commercial-00D4C8.svg)
+
+<!-- tbj:badges:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
+[![License](https://img.shields.io/badge/license-AGPLv3%20%2F%20Commercial-00E5FF)](LICENSE)
+[![thebooleanjulian.dev](https://img.shields.io/badge/by-thebooleanjulian.dev-05060D)](https://thebooleanjulian.dev)
+<!-- tbj:badges:end -->
 
 </div>
 
@@ -310,8 +314,10 @@ This project is dual licensed.
 
 Additional terms: see [`NOTICE`](NOTICE) for third-party notices and the [`TRADEMARKS.md`](TRADEMARKS.md) policy for use of the project name and branding.
 
+<!-- tbj:footer:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
 ---
 
 <div align="center">
-<sub>Built by <a href="https://github.com/TheBooleanJulian">@TheBooleanJulian</a></sub>
+<sub>Built by <a href="https://github.com/TheBooleanJulian">@TheBooleanJulian</a> · <a href="https://thebooleanjulian.dev">thebooleanjulian.dev</a></sub>
 </div>
+<!-- tbj:footer:end -->
